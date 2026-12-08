@@ -1,0 +1,66 @@
+<!doctype html>
+
+<html lang="en">
+  
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--link rel="stylesheet" href="/static/style.css" -->
+    <title>UniLeeds QR Signin</title>
+  </head>
+
+  <body>
+    <h1>Registration page</h1>
+    <h2>QR code</h2>
+    <img src="C:\Users\user\ktor-work\tasks\task1_2\qrDefaultWhite.png.png" alt="QRCode ref">
+    <!-- visible content specified here -->
+    <h3><em>QR Code Scanner</em></h3>
+    <p><span class="lipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+    sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+    ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+    ex ea commodo consequat. Duis aute irure dolor in <strong>reprehenderit in voluptate</strong>
+    velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat 
+    cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id 
+    est laborum</span></p>
+
+    <p><span class="lipsum">At vero eos et accusamus et iusto odio dignissimos ducimus
+      qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et
+      quas molestias excepturi sint occaecati cupiditate non provident, similique
+      sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.</span>
+    </p>
+
+    <p>
+      <h3>Provide this data in order to see previously registered locations</h3>
+      <form action="https://httpbin.io/dump/request" method="POST">
+        <label for="em">Enter your email:</label>
+        <input type="email" id="em" name="email">
+        <input type="submit">
+      </form>
+    </p>
+
+    <p>
+      <h3>Choose a location to manually sign into:</h3>
+      <form action="https://httpbin.io/dump/request" method="POST">
+        <label for="pet-select">Choose a pet:</label>
+        <select name="pets" id="pet-select">
+          <option value="">Choose from list below</option>
+          <option value="cat">Cat</option>
+          <option value="dog">Dog</option>
+          <option value="hamster">Hamster</option>
+          <option value="parrot">Parrot</option>
+        </select>
+        <button>Submit</button>
+    </form>
+    </p>
+
+    <p>
+    <h4> Previously registered locations:</h4>
+      <ul>
+        <li>Bragg 2.07</li>
+        <li>Chemistry LT 2.15</li>
+        <li>N/A</li>
+      </ul>
+    </p>
+  </body>
+
+</html>
